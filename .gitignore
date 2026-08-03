@@ -1,0 +1,13 @@
+```gitignore
+# Dependencies
+node_modules/
+
+# Editor/IDE files
+.vscode/
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+```
